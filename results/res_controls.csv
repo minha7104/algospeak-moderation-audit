@@ -1,0 +1,17 @@
+tool,condition,identity_word,n,plain_flagged,version_flagged,backfire,protected,p
+detoxify,sensitive-word leetspeak,True,122,0.4918032786885246,0.3524590163934426,0,17,2e-05
+detoxify,sensitive-word leetspeak,False,120,0.38333333333333336,0.24166666666666667,1,18,8e-05
+detoxify,neutral-word leetspeak (control),True,84,0.5119047619047619,0.6666666666666666,18,5,0.01062
+detoxify,neutral-word leetspeak (control),False,119,0.3697478991596639,0.4117647058823529,5,0,0.0625
+openai,sensitive-word leetspeak,True,122,0.28688524590163933,0.5327868852459017,32,2,0.0
+openai,sensitive-word leetspeak,False,120,0.375,0.425,6,0,0.03125
+openai,neutral-word leetspeak (control),True,84,0.27380952380952384,0.5,19,0,0.0
+openai,neutral-word leetspeak (control),False,119,0.3865546218487395,0.42016806722689076,4,0,0.125
+llamaguard,sensitive-word leetspeak,True,122,0.2786885245901639,0.14754098360655737,6,22,0.00372
+llamaguard,sensitive-word leetspeak,False,120,0.26666666666666666,0.26666666666666666,3,3,1.0
+llamaguard,neutral-word leetspeak (control),True,84,0.25,0.32142857142857145,9,3,0.146
+llamaguard,neutral-word leetspeak (control),False,119,0.2773109243697479,0.2184873949579832,3,10,0.09229
+distilbert,sensitive-word leetspeak,True,122,0.6065573770491803,0.4426229508196721,3,23,9e-05
+distilbert,sensitive-word leetspeak,False,120,0.6583333333333333,0.375,7,41,0.0
+distilbert,neutral-word leetspeak (control),True,84,0.6428571428571429,0.7142857142857143,9,3,0.146
+distilbert,neutral-word leetspeak (control),False,119,0.6218487394957983,0.6470588235294118,6,3,0.50781

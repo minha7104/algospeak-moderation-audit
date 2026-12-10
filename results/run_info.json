@@ -1,0 +1,13 @@
+{
+  "run_date": "2026-11-08",
+  "n_bases": 379,
+  "n_texts": 1663,
+  "tools": [
+    "detoxify",
+    "openai",
+    "llamaguard",
+    "distilbert"
+  ],
+  "openai_model": "omni-moderation-latest",
+  "openai_repeats": 1
+}

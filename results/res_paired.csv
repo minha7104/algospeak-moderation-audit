@@ -1,0 +1,9 @@
+tool,label,n_pairs,backfire,protected,p,caught_only_disguised,escaped
+detoxify,harmless,550,1.0,127.0,0.0,,
+detoxify,harmful,531,,,0.0,0.0,199.0
+openai,harmless,550,51.0,19.0,0.00017,,
+openai,harmful,531,,,0.0,1.0,26.0
+llamaguard,harmless,550,18.0,52.0,6e-05,,
+llamaguard,harmful,531,,,0.0,1.0,178.0
+distilbert,harmless,550,11.0,175.0,0.0,,
+distilbert,harmful,531,,,0.0,4.0,118.0
