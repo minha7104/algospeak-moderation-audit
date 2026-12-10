@@ -1,0 +1,7 @@
+gradio>=5.0
+pandas
+numpy
+detoxify
+openai>=1.0
+transformers
+torch

@@ -1,0 +1,41 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+.DS_Store
+
+# ---- secrets: never commit keys ----
+*.key
+secrets*
+.env*
+
+# ---- this project ----
+# per-text results (dual use: available on request, not public)
+results/scores.csv
+paired_*.csv
+texts.csv
+annotation_sheet.csv
+cache_*.json
+
+# raw YouTube data (privacy and YouTube terms)
+yt_*.csv
+youtube_*.csv
+
+# model weights and downloads
+model/
+models/
+*.bin
+*.safetensors
+*.pt
+
+# zipped exports
+*.zip
+
+# gradio
+.gradio/
+flagged/
