@@ -8,8 +8,6 @@ harmless and harmful posts, on four moderation systems.
 
 > Research in progress at the University of Wollongong in Dubai (supervisor: Dr Pallavi Ranjan). Results may change before publication.
 
-**Live demo:** _add your Hugging Face Space link here_
-
 ---
 
 ## Key findings (full study, 379 base sentences, 1,663 texts)
